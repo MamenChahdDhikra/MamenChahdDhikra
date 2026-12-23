@@ -32,47 +32,6 @@
 <p align="center"><img src="assets/radar.svg" width="460" alt="Projects by area: AI 2, Vision 1, Web and Mobile 3, Systems 1, Data 3"/></p>
 
 
-## `$ ls ./projects`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">Remote Sensing AI</h3>
-<p align="center">Mapping crops from satellite time series fused with climate, soil and topography data.</p>
-<p align="center"><code>PyTorch</code> <code>Transformers</code> <code>Remote Sensing</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">Automated Reasoning Engine</h3>
-<p align="center">SAT/DPLL, first-order, modal, default and description logic in one engine.</p>
-<p align="center"><code>Python</code> <code>Logic</code> <code>Zero dependencies</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">Neural Architecture Simulation</h3>
-<p align="center">Cognitive simulation engine with a 7-level neural hierarchy and deterministic memory.</p>
-<p align="center"><code>Java</code> <code>OOP</code> <code>Memory Management</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">Computer Vision Application</h3>
-<p align="center">Real-time hand tracking and drawing interface.</p>
-<p align="center"><code>OpenCV</code> <code>MediaPipe</code> <code>PyQt6</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">Health Companion Platform</h3>
-<p align="center">Full-stack health companion with a mobile-first interface and AI chat.</p>
-<p align="center"><code>FastAPI</code> <code>SQLite</code> <code>OpenFDA</code></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">Information Retrieval Study</h3>
-<p align="center">Evaluation and comparison of information retrieval systems.</p>
-<p align="center"><code>Information Retrieval</code> <code>Academic Project</code></p>
-</td>
-</tr>
-</table>
-
 ## `$ cat honors.log`
 
 | Year | Achievement |
