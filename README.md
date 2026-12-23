@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:06B6D4&height=230&section=header&text=Chahd%20Dhikra%20Mamen&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%20%26%20Machine%20Learning&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:06B6D4&height=230&section=header&text=Chahd%20Dhikra%20Mamen&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20%26%20AI&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt=""/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Building+intelligent+systems+with+Deep+Learning;Exploring+LLMs+and+AI+Agents;From+research+ideas+to+working+code" alt="Building intelligent systems"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Building+intelligent+systems+with+Deep+Learning;Software+Engineering+and+AI;Always+learning+something+new;From+research+ideas+to+working+code" alt="Building intelligent systems"/>
 </p>
 
 <p align="center">
@@ -16,8 +16,8 @@
 class ChahdDhikra:
     role      = "Master 2 Student, Intelligent Computer Systems"
     school    = "USTHB, Algiers 🇩🇿"
-    focus     = ["Deep Learning", "Time-Series Modeling", "Computer Vision"]
-    exploring = ["LLM-based Systems", "AI Agents"]
+    focus     = ["Software Engineering", "Deep Learning", "Time-Series Modeling", "Computer Vision"]
+    mindset   = "Always learning 🌱"
     speaks    = ["Arabic", "English", "French"]
 ```
 
@@ -28,7 +28,7 @@ class ChahdDhikra:
   <br/>
   <img src="https://skillicons.dev/icons?i=java,kotlin,js,react,fastapi,androidstudio&theme=dark" alt="Java, Kotlin, JavaScript, React, FastAPI, Android Studio"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=html,css,mysql,sqlite,git,github&theme=dark" alt="HTML, CSS, MySQL, SQLite, Git, GitHub"/>
+  <img src="https://skillicons.dev/icons?i=html,css,mysql,mongodb,sqlite,git,github&theme=dark" alt="HTML, CSS, MySQL, MongoDB, SQLite, Git, GitHub"/>
 </p>
 
 ## 🚀 Featured Projects
