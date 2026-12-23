@@ -1,70 +1,99 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Chahd%20Dhikra%20Mamen&fontSize=44&fontColor=ffffff" alt="Chahd Dhikra Mamen" width="100%"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:06B6D4&height=230&section=header&text=Chahd%20Dhikra%20Mamen&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=AI%20%26%20Machine%20Learning&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt=""/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning;Master+2+in+Intelligent+Computer+Systems;LLM-based+Systems+and+AI+Agents" alt="AI and Machine Learning"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Building+intelligent+systems+with+Deep+Learning;Exploring+LLMs+and+AI+Agents;From+research+ideas+to+working+code" alt="Building intelligent systems"/>
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/chahd-dhikra-mamen"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mamenchahddhikra@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=MamenChahdDhikra&style=for-the-badge&color=7C3AED&label=Profile+views" alt="Profile views"/>
 </p>
 
 ## 👩‍💻 About Me
 
-- 🎓 Master 2 student in **Intelligent Computer Systems** at **USTHB**, Algiers 🇩🇿
-- 🧠 Interested in **deep learning**, **LLM-based systems** and **AI agents**
-- 🛰️ I enjoy turning research ideas into working, reproducible code
+```python
+class ChahdDhikra:
+    role      = "Master 2 Student, Intelligent Computer Systems"
+    school    = "USTHB, Algiers 🇩🇿"
+    focus     = ["Deep Learning", "Time-Series Modeling", "Computer Vision"]
+    exploring = ["LLM-based Systems", "AI Agents"]
+    speaks    = ["Arabic", "English", "French"]
+```
 
 ## 🛠️ Tech Stack
 
-**AI & Data**
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit--learn"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-</p>
-
-**Software Development**
-
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,matlab&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, MATLAB"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=java,kotlin,js,react,fastapi,androidstudio&theme=dark" alt="Java, Kotlin, JavaScript, React, FastAPI, Android Studio"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=html,css,mysql,sqlite,git,github&theme=dark" alt="HTML, CSS, MySQL, SQLite, Git, GitHub"/>
 </p>
 
 ## 🚀 Featured Projects
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [MCTNet Crop Classification](https://github.com/MamenChahdDhikra/mctnet-multisource-crop-classification) | Sentinel-2 time series fused with climate, soil and topography data | PyTorch |
-| [Reasoning Engine](https://github.com/MamenChahdDhikra/reasoning-engine) | SAT/DPLL, first-order, modal, default and description logic, with zero dependencies | Python |
-| [NeuroCortex](https://github.com/MamenChahdDhikra/NeuroCortex) | Cognitive simulation engine with a 7-level neural hierarchy and deterministic memory | Java |
-| [Smart Whiteboard](https://github.com/MamenChahdDhikra/SMART-INTERACTIVE-WHITEBOARD) | Real-time hand-tracking whiteboard | OpenCV · MediaPipe · PyQt6 |
-| [VIHope](https://github.com/MamenChahdDhikra/vihope) | Full-stack health companion with an AI chat | FastAPI · SQLite |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🛰️ Crop Classification</h3>
+<p align="center">Mapping crops from Sentinel-2 time series fused with climate, soil and topography data.</p>
+<p align="center"><code>PyTorch</code> <code>Transformers</code> <code>Remote Sensing</code></p>
+<p align="center"><a href="https://github.com/MamenChahdDhikra/mctnet-multisource-crop-classification"><img src="https://img.shields.io/badge/View_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View 🛰️ Crop Classification"/></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🧩 Reasoning Engine</h3>
+<p align="center">SAT/DPLL, first-order, modal, default and description logic in one engine.</p>
+<p align="center"><code>Python</code> <code>Logic</code> <code>Zero dependencies</code></p>
+<p align="center"><a href="https://github.com/MamenChahdDhikra/reasoning-engine"><img src="https://img.shields.io/badge/View_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View 🧩 Reasoning Engine"/></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🧠 NeuroCortex</h3>
+<p align="center">Cognitive simulation engine with a 7-level neural hierarchy and deterministic memory.</p>
+<p align="center"><code>Java</code> <code>OOP</code> <code>Memory Management</code></p>
+<p align="center"><a href="https://github.com/MamenChahdDhikra/NeuroCortex"><img src="https://img.shields.io/badge/View_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View 🧠 NeuroCortex"/></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">✋ Smart Whiteboard</h3>
+<p align="center">Draw in the air with real-time hand tracking.</p>
+<p align="center"><code>OpenCV</code> <code>MediaPipe</code> <code>PyQt6</code></p>
+<p align="center"><a href="https://github.com/MamenChahdDhikra/SMART-INTERACTIVE-WHITEBOARD"><img src="https://img.shields.io/badge/View_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View ✋ Smart Whiteboard"/></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">💚 VIHope</h3>
+<p align="center">Full-stack health companion with a mobile-first interface and AI chat.</p>
+<p align="center"><code>FastAPI</code> <code>SQLite</code> <code>OpenFDA</code></p>
+<p align="center"><a href="https://github.com/MamenChahdDhikra/vihope"><img src="https://img.shields.io/badge/View_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View 💚 VIHope"/></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🔎 IR Systems Evaluation</h3>
+<p align="center">Evaluation of information retrieval systems.</p>
+<p align="center"><code>Information Retrieval</code> <code>University Project</code></p>
+<p align="center"><a href="https://github.com/MamenChahdDhikra/IR-Systems-Evaluation"><img src="https://img.shields.io/badge/View_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View 🔎 IR Systems Evaluation"/></a></p>
+</td>
+</tr>
+</table>
 
-## 🏆 Achievements
+## 🏆 Honors
 
-- 🥈 Second Degree Award, V International Olympiad on Financial Security (Russia, 2025)
-- 🎖️ Finalist, VI International Olympiad on Financial Security, "Will to Win" team diploma (Russia, 2026)
-- 🌍 Participant, International Youth Festival 2026 (Russia)
+| Year | Achievement |
+|:---:|---|
+| 2026 | 🎖️ Finalist, VI International Olympiad on Financial Security, “Will to Win” team diploma (Russia) |
+| 2026 | 🌍 Participant, International Youth Festival (Russia) |
+| 2025 | 🥈 Second Degree Award, V International Olympiad on Financial Security (Russia) |
 
-## 📊 GitHub Activity
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MamenChahdDhikra&theme=tokyonight" alt="GitHub activity" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MamenChahdDhikra&theme=tokyonight" width="100%" alt="Contribution overview"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MamenChahdDhikra&theme=tokyonight" width="49%" alt="Repositories per language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MamenChahdDhikra&theme=tokyonight" width="49%" alt="GitHub stats"/>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="" width="100%"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:06B6D4&height=110&section=footer" width="100%" alt=""/>
