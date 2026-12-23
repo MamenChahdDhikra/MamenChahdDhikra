@@ -27,6 +27,16 @@
 </tr>
 </table>
 
+## `$ uptime --stats`
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MamenChahdDhikra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" height="170" alt="GitHub stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MamenChahdDhikra&theme=tokyonight&hide_border=true&background=0D1117" height="170" alt="GitHub streak"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MamenChahdDhikra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" height="170" alt="Top languages"/>
+</p>
+
 ## `$ git log --projects-by-area`
 
 <p align="center"><img src="assets/radar.svg" width="460" alt="Projects by area: AI 2, Vision 1, Web and Mobile 3, Systems 1, Data 3"/></p>
